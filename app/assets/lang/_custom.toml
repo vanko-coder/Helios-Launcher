@@ -1,0 +1,20 @@
+# Custom Language File for Launcher Customizer
+
+[ejs.app]
+title = "Helios Launcher"
+
+[ejs.landing]
+mediaGitHubURL = "https://www.helioslauncher.it"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = "https://discord.helioslauncher.it"
+
+[ejs.settings]
+sourceGithubLink = "https://www.helioslauncher.it"
+supportLink = "https://discord.helioslauncher.it"
+
+[ejs.welcome]
+welcomeHeader = "BENVENUTO/A SU HELIOS LAUNCHER"
+welcomeDescription = ""
+welcomeDescCTA = "Copyright © 2025-2026 HELIOS STUDIOS"
